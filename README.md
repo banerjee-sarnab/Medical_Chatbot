@@ -1,4 +1,4 @@
-# Medical Chatbot using Retrieval-Augmented Generation (RAG)
+# AI-Powered Medical Chatbot using Retrieval-Augmented Generation (RAG)
 
 ## Overview
 
@@ -72,7 +72,7 @@ User Query
 | Metric | Result | Method |
 |---|---|---|
 | Recall@5 (retrieval) | 0.92 | Curated golden dataset of retrieved chunks |
-| Judged hallucinations | 13% reduction with cross-encoder re-ranking | Faithfulness scored by an LLM judge on 100+ test queries |
+| Judged hallucinations (Generation) | 13% reduction with cross-encoder re-ranking | Faithfulness scored by an LLM judge on 100+ test queries |
 | Average response latency | 1.35 s | Deployed Flask application on AWS |
 
 ---
