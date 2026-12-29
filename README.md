@@ -13,7 +13,7 @@ The system integrates large language models with vector search to ensure respons
 * Context-aware medical question answering using RAG
 * Dynamic retrieval mechanism for improved relevance
 * Conversational memory for handling follow-up queries
-* Integration with Llama-3-8B via Groq API
+* Integration with GPT-OSS-20B via Groq API
 * Deployed using GitHub Actions and AWS for scalability
 
 ---
@@ -29,12 +29,13 @@ The system integrates large language models with vector search to ensure respons
 ### Data & Retrieval
 
 * Pinecone (vector database)
-* HuggingFace embeddings
+* BERT embeddings
 * Multi-document PDF ingestion
 
 ### Advanced Retrieval
 
 * Dynamic Top-K retrieval
+* Cross-Encoder Re-ranker
 
 ### DevOps & Deployment
 
